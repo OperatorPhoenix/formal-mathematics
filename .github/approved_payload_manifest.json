@@ -1,0 +1,46 @@
+{
+  "dist_info_files": {
+    "formal_mathematics-0.1.6.dist-info/METADATA": "d421e017788faef784646c5076fb7970d03e4c4984762a420aad7b78c31f59d5",
+    "formal_mathematics-0.1.6.dist-info/RECORD": "7fa6dd4068a81f1da3cd94953ad6e21d15e588755293bc75ddad062ff4ad0b1e",
+    "formal_mathematics-0.1.6.dist-info/WHEEL": "ff309ddcdd65ebd02bc724dbf2bcc4a0ff53a5b61792a44548d383e4ebb19d3b",
+    "formal_mathematics-0.1.6.dist-info/entry_points.txt": "7e0f27514ea85fb2849f230ccc9c48830f44c9bdee9128ab4c79a0abf6532652",
+    "formal_mathematics-0.1.6.dist-info/licenses/LICENSE": "61a195078c8d591bb2b2e8ef6e8e76cf0a19b560ca2046e2d5fa76b0d03f0989",
+    "formal_mathematics-0.1.6.dist-info/top_level.txt": "994cdab4cfba6a2e765a959b6dc2a3af36b3f58e154128cf785b10e46f8c6239"
+  },
+  "dist_name": "formal-mathematics",
+  "expected_wheel_generator": "setuptools (80.9.0)",
+  "installed_file_count": 18,
+  "installed_files": {
+    "formal_mathematics/__init__.py": "7f2db90d865e1a339e78372078c63d7ab6ef38a5e655441dab3c11939b671637",
+    "formal_mathematics/__main__.py": "92e6efae557c543f1d6534e2c2b67b44e663fb6945be16d3f2ae4639d5c28b2e",
+    "formal_mathematics/abc_positive_engine.py": "79233dbb43d1c202cb1bbc432ebc9356af14d2a626af41f4e08001da9760fedd",
+    "formal_mathematics/bloch_qdilog_multipoint_bost.py": "1e480d6b3dae8c2b8cc13179def7e51a2c73dcd8ec4318c8ce466a6d65c7b98f",
+    "formal_mathematics/bost_isdisc_rallis_seesaw.py": "2c8eb8cb1e83ac65c9f4e2ff2f67b7bfee5daeac56f86a00a9d49b78014860a8",
+    "formal_mathematics/brandt_isotropic_jordan_congruence.py": "e5f8798a202fb5de6f3f89d1a563f0b8269715b1d3684cbbc14733d6cfd19440",
+    "formal_mathematics/certificates.py": "b2b645128cff863ce7cec40db63a65ff554c3062f6688fda4abab98acc0258b3",
+    "formal_mathematics/cli.py": "bb09ec5b849d652c57f1a5aeac0749681e6e96c07bd9267db27a95bb78d93325",
+    "formal_mathematics/csp_polymorphism_and_discrepancy_cert.py": "d79196add05bb8745325bf39dcb57c9c9bed8d43d2393e2bacb5cff80dd777f8",
+    "formal_mathematics/diophantine_bootstrap_engine.py": "125834d90223e58be4bb95be30940276fea8848e528995822c057875c97398df",
+    "formal_mathematics/habiro_all_weights_bridge.py": "b9c492ff1dbe9076c969931bf8dc287d2055db4e310bcdc8bd13afc5396f4a01",
+    "formal_mathematics/habiro_hecke_picard_parshin.py": "0e6901a5b4f4a6c81b9301e4bed3a12eaff9cb68c818a6cc474eeef2311afd77",
+    "formal_mathematics/habiro_motivic_rigidity.py": "4f952c9f95f2d0d46800b74acf5e54d6964949986d8723dfc1a9e0cb105e13cb",
+    "formal_mathematics/hodge_holonomy_galois_wronskian_resonance.py": "714845b55f5501e997046a51f8d60f0a8ecc5e00c87404b8c1b64d21ea438704",
+    "formal_mathematics/polyhedral_tseitin_and_clwe_cert.py": "e896eb5a4b777421beedcb8e2a0616963bab0519c9f9c6204605fd9823f48bc9",
+    "formal_mathematics/twisted_lattice_absolute_shtuka_synthesis.py": "ea6598b49618d947d1d2fe22fc816cc247a5c2968cb15b198349afb111ea0801",
+    "formal_mathematics/two_error_tensor_auditor.py": "d119292ecb05ad9033c2d87caf3655a8478d67e274cf97024607d03f999eafe4",
+    "formal_mathematics/wagner_qhodge_bost_slope.py": "3c8bd4450a1977f0a76acca3a58cacc3e8b4c13a4a8ad1203757d8f49b5cd224"
+  },
+  "py_pkg": "formal_mathematics",
+  "repo": "formal-mathematics",
+  "schema_version": "open-library-approved-payload-manifest/v2",
+  "source_anchor_sha256": {
+    "CITATION.cff": "2c3321a80a699f67b5da0b9a2a867cf6b153e91a8d08bec3ff9788877b7865df",
+    "LICENSE": "61a195078c8d591bb2b2e8ef6e8e76cf0a19b560ca2046e2d5fa76b0d03f0989",
+    "README.md": "5de1d9852573dc46b258e296a07e5a7585b4f345902f9a0625c13270e48438ed",
+    "pyproject.toml": "22df25a94d9934135a79f2ced8ef388e0943135b467c48b27c0ef02a95fdf45e"
+  },
+  "source_date_epoch": 1798761600,
+  "version": "0.1.6",
+  "wheel_dist_info_sha256": "83a3149a735d917fe9d8dd18b96ab665bfdd84ead6bc2131c1343b074e619435",
+  "wheel_installed_payload_sha256": "35017012086447e586aa7b0e1f3d55a42deb9cff4b26d94e2370e83244734a9b"
+}

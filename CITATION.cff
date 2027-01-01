@@ -1,0 +1,46 @@
+cff-version: 1.2.0
+message: If you use this software, formal proof library, or research manuscript collection, please cite
+  it using the metadata below (released under MITNC-1.1).
+type: software
+title: 'Formal Mathematics (formal-mathematics): Boolean Discrepancy, Tensor Rank, CSP Dichotomy, Prime-Carry
+  Cohomology, and Mahler Bounds in Lean 4'
+version: 0.1.6
+date-released: '2027-01-01'
+authors:
+- family-names: Phoenix
+  alias: OperatorPhoenix
+  website: https://github.com/OperatorPhoenix
+repository-code: https://github.com/OperatorPhoenix/formal-mathematics
+url: https://github.com/OperatorPhoenix/open-library
+license-url: https://github.com/OperatorPhoenix/formal-mathematics/blob/main/LICENSE
+abstract: Independent Mathlib-only Lean 4 proof root and exact-arithmetic Python check suite mechanizing
+  Walsh-Fourier and Forster margin walls, Strassen rank vs. border-rank separation, CAT(0) Hamming non-embeddability,
+  Schaefer and Tseitin CSP barriers, Witt prime-carry 2-cocycles, polynomial q-Hecke algebra, and Landau-Mahler
+  inequalities.
+keywords:
+- formal-mathematics
+- lean4
+- boolean-fourier-analysis
+- tensor-rank
+- constraint-satisfaction
+- group-cohomology
+- mahler-measure
+references:
+- type: report
+  title: 'P07A: Formalized Boolean Fourier Discrepancy, Strassen Tensor Rank, Metric Non-Embeddability,
+    and Constraint-Satisfaction Obstructions in Lean 4'
+  authors:
+  - family-names: Phoenix
+    alias: OperatorPhoenix
+    website: https://github.com/OperatorPhoenix
+  year: 2027
+  url: https://github.com/OperatorPhoenix/open-library/blob/main/papers/specialized/P07A_boolean_fourier_tensor_rank_and_csp_obstructions.md
+- type: report
+  title: 'P07B: Formalized Prime-Carry Cohomology, Polynomial q-Deformation Algebra, Weighted Matrix Congruences,
+    and Blaschke-Landau-Mahler Inequalities in Lean 4'
+  authors:
+  - family-names: Phoenix
+    alias: OperatorPhoenix
+    website: https://github.com/OperatorPhoenix
+  year: 2027
+  url: https://github.com/OperatorPhoenix/open-library/blob/main/papers/specialized/P07B_prime_carry_q_deformation_and_mahler_identities.md
